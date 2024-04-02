@@ -32,4 +32,12 @@ Por enquanto ignorar possíveis mensagens de erro er na sequencia adicionar os W
 }
 </code>
 
-Na tela inicial (main.dart), adicionar o código ao onPressed() do botão ( pode ser criada uma função mas essa será uma alteração posterior para melhoria
+Na tela inicial (main.dart), adicionar o código ao onPressed() do botão ( pode ser criada uma função mas essa será uma alteração posterior para melhoria)
+<code>  ElevatedButton(onPressed:(){
+             Navigator.push(
+                    context,
+                    MaterialPageRoute(builder:
+                       (context) => const SegundaPag()),
+                         );
+          }
+</code>
