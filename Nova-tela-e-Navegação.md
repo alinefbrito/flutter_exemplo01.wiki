@@ -1,9 +1,13 @@
+Branch aula02
+
 Na pasta lib criar um novo arquivo .dart ( aqui chamado de segundapag.dart)
 
 ![Novo Arquivo](img/prints/img06.png)
 
-No novo arquivo adicionar o importe do material
+No novo arquivo adicionar o import do material
 `import 'package:flutter/material.dart';`
+Incluir também o import para a main.dart
+`import 'package:exemplo01/main.dart';`
 
 Na sequencia criar a classe principal da nova página
 `class SegundaPag extends StatelessWidget {
