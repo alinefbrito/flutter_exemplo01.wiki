@@ -1,20 +1,20 @@
-Branch aula02
+Branch: aula02
 
-Na pasta lib criar um novo arquivo .dart ( aqui chamado de segundapag.dart)
+# Criar uma nova Página
+
+Na pasta lib criar um novo arquivo .dart ( aqui chamado de `segundapag.dart`)
 
 ![Novo Arquivo](img/prints/img06.png)
 
 No novo arquivo adicionar o import do material
 `import 'package:flutter/material.dart';`
-Incluir também o import para a main.dart
-`import 'package:exemplo01/main.dart';`
 
 Na sequencia criar a classe principal da nova página
-`class SegundaPag extends StatelessWidget {
+<code> class SegundaPag extends StatelessWidget {
   const SegundaPag({super.key});
-`
+</code>
 
-Por enquanto ignorar possíveis mensagens de erro er na sequencia adicionar os Widgets, no caso será incluída apenas uma App Bar e um botão que direcionará a página anterior
+Por enquanto ignorar possíveis mensagens de erro e  na sequencia adicionar os Widgets, no caso será incluída apenas uma App Bar e no body um a mensagem de texto e  um botão que direcionará a página anterior
 
 <code> 
 @override
@@ -23,25 +23,57 @@ Por enquanto ignorar possíveis mensagens de erro er na sequencia adicionar os W
       appBar: AppBar(
         title: const Text('Segunda Tela'),
       ),
-      body: Center(
-        child: ElevatedButton(
+      body: Center(child: Column(children:
+      [const Text("Dados Recebidos"),
+         ElevatedButton(
           onPressed: () {
             // Botão que voltará ´para a tela anterior
           },
           child: const Text('Voltar!'),
         ),
-      ),
-    );
-  }
+     ] ),
+    ));
+</code>
+
+# Main
+
+O primeiro passo necessário é ajustar o construtos da classe:
+
+Original:
+<code>
+void main() {
+  runApp(const MainApp());
 }
 </code>
 
-Na tela inicial (main.dart), adicionar o código ao onPressed() do botão ( pode ser criada uma função mas essa será uma alteração posterior para melhoria)
+Alterar para:
+
+<code>
+void main() {
+  runApp(const MaterialApp (title: "App",
+      home: MainApp(),));
+}
+</code>
+
+Se essa alteração não for realizada ocorrerá o erro:** Navigator operation requested with a context that does not include a Navigator**
+Na tela inicial (main.dart), adicionar o código ao onPressed() do botão ( pode ser criada uma função mas essa será uma alteração posterior para melhoria):
+
 <code>  ElevatedButton(onPressed:(){
              Navigator.push(
                     context,
                     MaterialPageRoute(builder:
                        (context) => const SegundaPag()),
                          );
+          }
+</code>
+
+# Segunda Página - Voltar
+
+Para implementar o voltar na tela de Destino é utilizada a função Pop da classe Navigator:
+
+<code>
+ElevatedButton(
+          onPressed: () {
+            Navigator.pop(context);
           }
 </code>
