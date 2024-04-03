@@ -36,7 +36,7 @@ Por enquanto ignorar possíveis mensagens de erro e  na sequencia adicionar os W
     ));
 </code>
 
-# Main
+# Ajustar a Main
 
 O primeiro passo necessário é ajustar o construtos da classe:
 
