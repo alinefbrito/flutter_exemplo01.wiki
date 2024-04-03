@@ -33,7 +33,7 @@ A a partir de agora iremos adicionar novos elementos. Primeiro iremos incluir um
 ````
 Resultado:
 
-![Appbar](img/prints/img05.png)
+![Appbar](https://github.com/alinefbrito/flutter_exemplo01/blob/main/img/prints/img05.png)
 
 Para outras opções de design: [AppBar Flutter](https://howtoflutter.dev/widgets/appbar/)
 
