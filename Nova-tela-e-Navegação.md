@@ -4,7 +4,7 @@ Branch: aula02
 
 Na pasta lib criar um novo arquivo .dart ( aqui chamado de `segundapag.dart`)
 
-![Novo Arquivo](img/prints/img06.png)
+![Novo Arquivo](https://github.com/alinefbrito/flutter_exemplo01/blob/main/img/prints/img06.png)
 
 No novo arquivo adicionar o import do material
 `import 'package:flutter/material.dart';`
