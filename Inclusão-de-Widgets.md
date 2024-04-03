@@ -99,7 +99,23 @@ o body foi construído de forma a representar um formulário de entrada simples 
 
 ## Assets
 
-Assets são os arquivos que podem ser incluídos em uma aplicação, como fontes, imagens e  arquivos de dados. No flutter é preciso indicar para o projeto quais serão os arquivos considerados assets, não é suficiente apenas criar uma pasta com os arquivos no projeto, para isso  é necessário alterar o arquivo pubspec.yaml 
-Para outras opções de design: [AppBar Flutter](https://howtoflutter.dev/widgets/appbar/)
+Assets são os arquivos que podem ser incluídos em uma aplicação, como fontes, imagens e  arquivos de dados. No flutter é preciso indicar para o projeto quais serão os arquivos considerados assets, não é suficiente apenas criar uma pasta com os arquivos no projeto, para isso  é necessário alterar o arquivo pubspec.yaml
+
+![pubspec.yaml](https://github.com/alinefbrito/flutter_exemplo01/blob/main/img/prints/img07.png)
+
+ No arquivo incluir a referência dos assets na tag `flutter`:
+<code>
+flutter:
+  uses-material-design: true
+  assets:
+    - img/
+</code>
+
+Podem ser incluídos diretórios ou arquivos específicos, no caso foi incluída a pasta img, que contém as imagens da app
+
+
+Para outras opções de design: 
+* [AppBar Flutter](https://howtoflutter.dev/widgets/appbar/)
+* [Imagens](https://howtoflutter.dev/how-to-add-border-to-an-image-in-flutter/)
 
 Os elementos do corpo do app foram comentados no arquivo  [Main.dart](lib/main.dart)
