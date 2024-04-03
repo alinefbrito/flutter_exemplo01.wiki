@@ -25,6 +25,7 @@ Por enquanto ignorar possíveis mensagens de erro e  na sequencia adicionar os W
       ),
       body: Center(child: Column(children:
       [const Text("Dados Recebidos"),
+        Image.asset('img/img02.jpg',width: 220,height: 220,),
          ElevatedButton(
           onPressed: () {
             // Botão que voltará ´para a tela anterior
