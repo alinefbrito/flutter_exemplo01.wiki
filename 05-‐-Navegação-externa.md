@@ -3,7 +3,7 @@ Para possibilitar a navegação externa primeiramente é necessário adicionar a
 > dependencies:
  >  > url_launcher: ^6.1.11
 </code>
-Para melhorar a experiência  ativar o modo desenvolvedor do Windows
+Para melhorar a experiência e permitir a depuração em aplicativos Windows, ativar o modo desenvolvedor do Sistema Operacional
 
 ![image](https://github.com/user-attachments/assets/cf055b51-89c9-4e04-9f5b-d3cd0a5c3758)
 
